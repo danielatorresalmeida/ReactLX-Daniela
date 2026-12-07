@@ -1,0 +1,35 @@
+.course-goal {
+  background-color: #20232a;
+  color: #ffffff;
+  padding: 32px 24px;
+  text-align: center;
+  border-radius: 12px;
+  border-bottom: 3px solid #61dafb;
+}
+
+#root .course-goal h2 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #61dafb;
+  margin-bottom: 16px;
+}
+
+.course-goal p {
+  color: #e2e8f0;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+.course-goal menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 24px 0;
+}
+
+.example-code { text-align: left; padding: 12px; background: #16191f; border-radius: 8px; overflow-x: auto; }
+.example-code code { display: block; white-space: pre; color: #e2e8f0; background: transparent; padding: 0; }

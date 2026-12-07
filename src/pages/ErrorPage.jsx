@@ -1,0 +1,11 @@
+import { Link } from "react-router-dom";
+
+export default function ErrorPage() {
+  return (
+    <section className="exercise">
+      <h3>
+        Estás perdido? Volta <Link to="/">aqui</Link>.
+      </h3>
+    </section>
+  );
+}

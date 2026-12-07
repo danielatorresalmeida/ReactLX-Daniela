@@ -1,0 +1,95 @@
+/* Estilos comuns. Bootstrap gere a grelha, os formulários e os botões. */
+#root {
+  width: 100%;
+  max-width: 1100px;
+  min-height: 100svh;
+  margin: 0 auto;
+  padding: clamp(12px, 3vw, 24px);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: center;
+}
+
+.exercise, #center, .social-card {
+  padding: clamp(16px, 3vw, 24px);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--social-bg);
+  text-align: center;
+  min-width: 0;
+}
+.exercise h2 { font-size: 1.25rem; font-weight: 600; margin-bottom: 16px; }
+.exercise p { margin-bottom: 10px; }
+.login-panel { max-width: 600px; }
+.login-panel .form-control { background: var(--bg); color: var(--text-h); border-color: var(--border); }
+.btn.active-btn, .btn.active-btn:hover, .btn.active-btn:focus {
+  background-color: #198754;
+  border-color: #198754;
+  color: white;
+}
+#center { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+#center h2 { font-size: clamp(26px, 4vw, 42px); margin: 12px 0; }
+.social-card { height: 100%; }
+.social-card .icon { width: 24px; height: 24px; margin-bottom: 12px; }
+.social-card p { margin-bottom: 4px; }
+.alert h2 { color: inherit; }
+[data-testid="price"] { font-size: 1.5rem; font-weight: 600; }
+
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+
+  &:hover {
+    border-color: var(--accent-border);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.hero {
+  position: relative;
+
+  .base,
+  .framework,
+  .vite {
+    inset-inline: 0;
+    margin: 0 auto;
+  }
+
+  .base {
+    width: 170px;
+    position: relative;
+    z-index: 0;
+  }
+
+  .framework,
+  .vite {
+    position: absolute;
+  }
+
+  .framework {
+    z-index: 1;
+    top: 34px;
+    height: 28px;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
+      scale(1.4);
+  }
+
+  .vite {
+    z-index: 0;
+    top: 107px;
+    height: 26px;
+    width: auto;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
+      scale(0.8);
+  }
+}
