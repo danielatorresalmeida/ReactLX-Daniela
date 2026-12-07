@@ -1,5 +1,5 @@
 
-# ReactLX — Daniela Torres Almeida
+# ReactLX - Daniela Torres Almeida
 
 Projeto desenvolvido durante o módulo de React do curso
 Software Developer do CESAE Digital.
@@ -41,11 +41,11 @@ Os dados são fictícios e estão guardados no ficheiro
 
 ## Organização
 
-- `src/components` — Componentes reutilizáveis.
-- `src/pages` — Páginas da aplicação.
-- `src/data` — Dados da aplicação.
-- `src/assets` — Recursos gráficos.
-- `src/App.jsx` — Configuração das rotas.
+- `src/components` - Componentes reutilizáveis.
+- `src/pages` - Páginas da aplicação.
+- `src/data` - Dados da aplicação.
+- `src/assets` - Recursos gráficos.
+- `src/App.jsx` - Configuração das rotas.
 
 ## Executar o projeto
 
